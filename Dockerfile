@@ -1,5 +1,5 @@
 # The reminders slowapp: Pillow only, on the slim base (pinned by tag and digest; Dependabot bumps it).
-FROM ghcr.io/mike-anderson/slowapp-python:1.5.0@sha256:ba854f3f6bda285b05ebdfb73115475eeef545c87b1d9c47a1d7434de66777a6
+FROM ghcr.io/mike-anderson/slowapp-python:1.6.0@sha256:022b844da493968889ccfd9fdda053e837c2bdec21e3bf3e70cf9eae993dc1a1
 COPY slowapp.toml /app/slowapp.toml
 # renderer/assets/fonts is a symlink to the base's /opt/slowapp/fonts.
 COPY epd /opt/app/epd
